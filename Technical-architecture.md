@@ -1,4 +1,4 @@
-* Spring boot
+* Spring Boot
 * Spring MVC
 * Spring data jpa
 * MySql
