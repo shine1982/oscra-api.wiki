@@ -6,7 +6,7 @@ https://devcenter.heroku.com/start
 
 A disadvantage about database in heroku is, heroku support PostgreSql prefectly, but not MySQL, if you want to deploy MySQL, then either by migrating to postgresql via plugin, or by converting to PostgreSql
 
-A bonus is we can use ssh to connect to instance, `heroku run bash`(should ssh key before the connection)
+A bonus is we can use ssh to connect to instance, `heroku run bash`(should add ssh key before the connection)
 # Pre-acquired
 * [Tutorial of common java app deployment](https://devcenter.heroku.com/articles/getting-started-with-java#introduction) 
 * [Installtion of heroku-cli](https://devcenter.heroku.com/articles/getting-started-with-java#set-up)
