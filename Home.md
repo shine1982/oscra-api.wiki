@@ -4,3 +4,4 @@ To start application, run Application.java
 To test the APIs: use swagger page:
 http://localhost:8080/swagger-ui.html
 # Depoly
+[deploy to heroku](https://github.com/shine1982/oscra-api/wiki/Deploy-to-Heroku)
