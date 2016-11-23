@@ -31,7 +31,7 @@ A bonus is we can use ssh to connect to instance, `heroku run bash`(should add s
 ## Deploy with heroku plugin 
 The simpliest way I found, or you can use git as the common way in heroku to deploy, so here I introduce the way using heroku-cli-deploy.
 
-Installation Heroku plugin heroku-cli-deploy
+## Installation Heroku plugin heroku-cli-deploy
 
-[War deployment](https://devcenter.heroku.com/articles/war-deployment)
+## [War deployment](https://devcenter.heroku.com/articles/war-deployment)
 `heroku war:deploy <path_to_war_file> --app <app_name>`
