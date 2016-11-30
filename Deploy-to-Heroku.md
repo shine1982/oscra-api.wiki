@@ -35,3 +35,16 @@ The simpliest way I found, or you can use git as the common way in heroku to dep
 
 ## [War deployment](https://devcenter.heroku.com/articles/war-deployment)
 `heroku war:deploy <path_to_war_file> --app <app_name>`
+
+# Deploy MySQL database in Heroku
+In fact, Heroku supports PostgreSQL, but it does not support MySQL directly. 
+Then two options: 
+* transform MySQL to PostgreSQL
+* Use add-on to support MySQL
+
+## Using ClearDB MySQL
+[ClearDB MySQL Tutorial](https://devcenter.heroku.com/articles/cleardb)
+
+[Java MySQL SSL settings](https://dev.mysql.com/doc/connector-j/5.1/en/connector-j-reference-using-ssl.html)
+
+[Difference between truststore and keystore](http://javarevisited.blogspot.fr/2012/09/difference-between-truststore-vs-keyStore-Java-SSL.html)
