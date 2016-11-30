@@ -42,9 +42,14 @@ Then two options:
 * transform MySQL to PostgreSQL
 * Use add-on to support MySQL
 
-## Using ClearDB MySQL
+## Using ClearDB MySQL with SSL
 [ClearDB MySQL Tutorial](https://devcenter.heroku.com/articles/cleardb)
 
 [Java MySQL SSL settings](https://dev.mysql.com/doc/connector-j/5.1/en/connector-j-reference-using-ssl.html)
 
 [Difference between truststore and keystore](http://javarevisited.blogspot.fr/2012/09/difference-between-truststore-vs-keyStore-Java-SSL.html)
+
+### Where to find the Java cacerts
+`jdk_home = "/usr/libexec/java_home"`
+
+`jdk_home/jre/lib/security`
