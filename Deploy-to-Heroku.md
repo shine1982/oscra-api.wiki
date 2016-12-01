@@ -49,6 +49,8 @@ Then two options:
 
 [Difference between truststore and keystore](http://javarevisited.blogspot.fr/2012/09/difference-between-truststore-vs-keyStore-Java-SSL.html)
 
+[How to use keytool](https://www.sslshopper.com/article-most-common-java-keytool-keystore-commands.html)
+
 ### Where to find the Java cacerts on Mac
 `jdk_home = "/usr/libexec/java_home"`
 
