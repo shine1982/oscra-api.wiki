@@ -55,3 +55,12 @@ Then two options:
 `jdk_home = "/usr/libexec/java_home"`
 
 `jdk_home/jre/lib/security`
+
+### Process to import cleardb cacert into java cacerts(truststore) and generate keystore
+`#import clear-db CA cert into truststore "cacerts"
+keytool -import -alias ClearDBCacert -file ./ClearDB/cleardb-ca.pem -keystore cacerts
+
+#transform client cert to the form "der" via oenssl
+openssl x509 -outform DER -in ./ClearDB/b897e7e3d11047-cert.pem -out b897e7e3d11047-cert.cert
+
+keytool -genkey -keyalg rsa -alias cleardbClientCertificate -keystore keystore`
